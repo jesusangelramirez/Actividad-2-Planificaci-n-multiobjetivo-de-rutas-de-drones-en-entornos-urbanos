@@ -1,0 +1,19 @@
+{
+  "name": "actividad2-drones",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Planificación multiobjetivo sobre un grafo de visibilidad",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "npm run generar && npm test && npm run experimentos && npm run metricas",
+    "generar": "node generarInstancias.js",
+    "test": "node --test pruebas.js",
+    "resolver": "node principal.js",
+    "experimentos": "node experimentos.js",
+    "metricas": "node metricas.js"
+  },
+  "license": "UNLICENSED"
+}

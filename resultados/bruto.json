@@ -1,0 +1,7913 @@
+{
+  "metadatos": {
+    "fecha": "2026-12-14T17:02:34.313Z",
+    "node": "v26.13.1",
+    "platform": "win32",
+    "release": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) i7-9700 CPU @ 3.00GHz",
+    "nucleosLogicosVisibles": 8,
+    "availableParallelism": 8,
+    "semillas": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "parametros": {
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "iteraciones": 700
+    },
+    "semillaInstancia": 20261213,
+    "definicionTiempo": "Preparación y resolución; excluye arranque, lectura JSON, validación final y serialización.",
+    "definicionMemoria": "process.resourceUsage().maxRSS; proceso independiente (consultar unidades de la plataforma).",
+    "metodologia": "Un proceso Node por réplica, ejecuciones secuenciales; orden de métodos rotado por réplica."
+  },
+  "resultados": [
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "bb",
+      "semilla": 101,
+      "tiempoMs": 125.7493,
+      "preparacionMs": 4.145000000000003,
+      "resolucionMs": 121.6043,
+      "picoRssKiB": 58652,
+      "frente": [
+        {
+          "objetivos": [
+            39442,
+            22102,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41289,
+            21372,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41292,
+            21295,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            39957,
+            22088,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41622,
+            20619,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40208,
+            21991,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D7",
+            "D4",
+            "R3",
+            "D6",
+            "D1",
+            "D2",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "completa",
+      "demostrado": true,
+      "expandidos": 13417,
+      "examinados": 176969,
+      "podadosCota": 153373,
+      "podadosEstado": 10179,
+      "hojas": 600,
+      "tamanoInicial": 2,
+      "clavesEstados": 2891,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 1
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "geo",
+      "semilla": 101,
+      "tiempoMs": 8.436300000000003,
+      "preparacionMs": 4.180900000000001,
+      "resolucionMs": 4.255400000000002,
+      "picoRssKiB": 48004,
+      "frente": [
+        {
+          "objetivos": [
+            43701,
+            22051,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D8",
+            "D3",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D10",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            47370,
+            20960,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D2",
+            "D10",
+            "R1",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 77,
+      "replica": 1
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "sa",
+      "semilla": 101,
+      "tiempoMs": 71.3215,
+      "preparacionMs": 4.0563999999999965,
+      "resolucionMs": 67.2651,
+      "picoRssKiB": 50772,
+      "frente": [
+        {
+          "objetivos": [
+            40208,
+            21991,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D7",
+            "D4",
+            "R3",
+            "D6",
+            "D1",
+            "D2",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            39442,
+            22102,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41622,
+            20619,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D10",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41289,
+            21372,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D2",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 4977,
+      "aceptadas": 575,
+      "aceptadasPeores": 261,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 1
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "geo",
+      "semilla": 202,
+      "tiempoMs": 8.490399999999998,
+      "preparacionMs": 4.241299999999999,
+      "resolucionMs": 4.2490999999999985,
+      "picoRssKiB": 48400,
+      "frente": [
+        {
+          "objetivos": [
+            43701,
+            22051,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D8",
+            "D3",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D10",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            47370,
+            20960,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D2",
+            "D10",
+            "R1",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 77,
+      "replica": 2
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "sa",
+      "semilla": 202,
+      "tiempoMs": 71.317,
+      "preparacionMs": 3.924299999999999,
+      "resolucionMs": 67.39269999999999,
+      "picoRssKiB": 51176,
+      "frente": [
+        {
+          "objetivos": [
+            39545,
+            23092,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40208,
+            21991,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D7",
+            "D4",
+            "R3",
+            "D6",
+            "D1",
+            "D2",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41622,
+            20619,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D10",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41289,
+            21372,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D2",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 4977,
+      "aceptadas": 439,
+      "aceptadasPeores": 208,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 2
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "bb",
+      "semilla": 202,
+      "tiempoMs": 138.0763,
+      "preparacionMs": 4.395800000000001,
+      "resolucionMs": 133.6805,
+      "picoRssKiB": 59960,
+      "frente": [
+        {
+          "objetivos": [
+            39442,
+            22102,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41289,
+            21372,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41292,
+            21295,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            39957,
+            22088,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41622,
+            20619,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40208,
+            21991,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D7",
+            "D4",
+            "R3",
+            "D6",
+            "D1",
+            "D2",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "completa",
+      "demostrado": true,
+      "expandidos": 13417,
+      "examinados": 176969,
+      "podadosCota": 153373,
+      "podadosEstado": 10179,
+      "hojas": 600,
+      "tamanoInicial": 2,
+      "clavesEstados": 2891,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 2
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "sa",
+      "semilla": 303,
+      "tiempoMs": 77.8906,
+      "preparacionMs": 4.453099999999999,
+      "resolucionMs": 73.4375,
+      "picoRssKiB": 51212,
+      "frente": [
+        {
+          "objetivos": [
+            39442,
+            22102,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            39957,
+            22088,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40208,
+            21991,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D7",
+            "D4",
+            "R3",
+            "D6",
+            "D1",
+            "D2",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41622,
+            20619,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D10",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41289,
+            21372,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D2",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 4977,
+      "aceptadas": 661,
+      "aceptadasPeores": 326,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 3
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "bb",
+      "semilla": 303,
+      "tiempoMs": 131.6497,
+      "preparacionMs": 4.090600000000002,
+      "resolucionMs": 127.55909999999999,
+      "picoRssKiB": 59796,
+      "frente": [
+        {
+          "objetivos": [
+            39442,
+            22102,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41289,
+            21372,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41292,
+            21295,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            39957,
+            22088,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41622,
+            20619,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40208,
+            21991,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D7",
+            "D4",
+            "R3",
+            "D6",
+            "D1",
+            "D2",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "completa",
+      "demostrado": true,
+      "expandidos": 13417,
+      "examinados": 176969,
+      "podadosCota": 153373,
+      "podadosEstado": 10179,
+      "hojas": 600,
+      "tamanoInicial": 2,
+      "clavesEstados": 2891,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 3
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "geo",
+      "semilla": 303,
+      "tiempoMs": 9.361,
+      "preparacionMs": 4.205400000000001,
+      "resolucionMs": 5.1556,
+      "picoRssKiB": 48192,
+      "frente": [
+        {
+          "objetivos": [
+            43701,
+            22051,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D8",
+            "D3",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D10",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            47370,
+            20960,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D2",
+            "D10",
+            "R1",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 77,
+      "replica": 3
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "bb",
+      "semilla": 404,
+      "tiempoMs": 136.5027,
+      "preparacionMs": 3.9811000000000014,
+      "resolucionMs": 132.5216,
+      "picoRssKiB": 60568,
+      "frente": [
+        {
+          "objetivos": [
+            39442,
+            22102,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41289,
+            21372,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41292,
+            21295,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            39957,
+            22088,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41622,
+            20619,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40208,
+            21991,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D7",
+            "D4",
+            "R3",
+            "D6",
+            "D1",
+            "D2",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "completa",
+      "demostrado": true,
+      "expandidos": 13417,
+      "examinados": 176969,
+      "podadosCota": 153373,
+      "podadosEstado": 10179,
+      "hojas": 600,
+      "tamanoInicial": 2,
+      "clavesEstados": 2891,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 4
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "geo",
+      "semilla": 404,
+      "tiempoMs": 9.065600000000003,
+      "preparacionMs": 4.654800000000002,
+      "resolucionMs": 4.410800000000002,
+      "picoRssKiB": 48040,
+      "frente": [
+        {
+          "objetivos": [
+            43701,
+            22051,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D8",
+            "D3",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D10",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            47370,
+            20960,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D2",
+            "D10",
+            "R1",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 77,
+      "replica": 4
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "sa",
+      "semilla": 404,
+      "tiempoMs": 75.9846,
+      "preparacionMs": 4.304400000000005,
+      "resolucionMs": 71.6802,
+      "picoRssKiB": 50876,
+      "frente": [
+        {
+          "objetivos": [
+            41289,
+            21372,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40208,
+            21991,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D7",
+            "D4",
+            "R3",
+            "D6",
+            "D1",
+            "D2",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41622,
+            20619,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            39442,
+            22102,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 4977,
+      "aceptadas": 640,
+      "aceptadasPeores": 297,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 4
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "geo",
+      "semilla": 505,
+      "tiempoMs": 9.541899999999998,
+      "preparacionMs": 4.241,
+      "resolucionMs": 5.300899999999999,
+      "picoRssKiB": 47964,
+      "frente": [
+        {
+          "objetivos": [
+            43701,
+            22051,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D8",
+            "D3",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D10",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            47370,
+            20960,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D2",
+            "D10",
+            "R1",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 77,
+      "replica": 5
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "sa",
+      "semilla": 505,
+      "tiempoMs": 76.8896,
+      "preparacionMs": 3.9216999999999977,
+      "resolucionMs": 72.96790000000001,
+      "picoRssKiB": 51304,
+      "frente": [
+        {
+          "objetivos": [
+            41622,
+            20619,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41289,
+            21372,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D1",
+            "D4",
+            "D7",
+            "R3",
+            "D6",
+            "D2",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            39970,
+            24857,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "R2",
+            "D7",
+            "D4",
+            "D1",
+            "D6",
+            "R1",
+            "D2",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40208,
+            21991,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D7",
+            "D4",
+            "R3",
+            "D6",
+            "D1",
+            "D2",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 4977,
+      "aceptadas": 634,
+      "aceptadasPeores": 293,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 5
+    },
+    {
+      "instancia": "city_10",
+      "n": 10,
+      "algoritmo": "bb",
+      "semilla": 505,
+      "tiempoMs": 129.6333,
+      "preparacionMs": 4.137799999999999,
+      "resolucionMs": 125.49549999999999,
+      "picoRssKiB": 59868,
+      "frente": [
+        {
+          "objetivos": [
+            39442,
+            22102,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41289,
+            21372,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41292,
+            21295,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D2",
+            "R1",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            39957,
+            22088,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "R1",
+            "D1",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41622,
+            20619,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D10",
+            "D6",
+            "R3",
+            "D7",
+            "D4",
+            "D1",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40208,
+            21991,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D7",
+            "D4",
+            "R3",
+            "D6",
+            "D1",
+            "D2",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "completa",
+      "demostrado": true,
+      "expandidos": 13417,
+      "examinados": 176969,
+      "podadosCota": 153373,
+      "podadosEstado": 10179,
+      "hojas": 600,
+      "tamanoInicial": 2,
+      "clavesEstados": 2891,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 5
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "bb",
+      "semilla": 101,
+      "tiempoMs": 223.69760000000002,
+      "preparacionMs": 4.7911,
+      "resolucionMs": 218.9065,
+      "picoRssKiB": 68460,
+      "frente": [
+        {
+          "objetivos": [
+            43722,
+            22635,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41390,
+            22935,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43610,
+            24362,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43709,
+            24193,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42742,
+            24717,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D15",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42841,
+            24548,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D15",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 20123,
+      "examinados": 300000,
+      "podadosCota": 269399,
+      "podadosEstado": 10478,
+      "hojas": 642,
+      "tamanoInicial": 3,
+      "clavesEstados": 4803,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 1
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "geo",
+      "semilla": 101,
+      "tiempoMs": 12.4098,
+      "preparacionMs": 5.0382,
+      "resolucionMs": 7.371600000000001,
+      "picoRssKiB": 48788,
+      "frente": [
+        {
+          "objetivos": [
+            48805,
+            30639,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D4",
+            "D7",
+            "D11",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D5",
+            "R2",
+            "D14",
+            "D6",
+            "R1",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            51083,
+            25143,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D1",
+            "D15",
+            "R1",
+            "D2",
+            "D12",
+            "D10",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49864,
+            26502,
+            3
+          ],
+          "ruta": [
+            "H",
+            "R1",
+            "D15",
+            "D2",
+            "D12",
+            "D10",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D1",
+            "D6",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 112,
+      "replica": 1
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "sa",
+      "semilla": 101,
+      "tiempoMs": 99.77159999999999,
+      "preparacionMs": 5.0405000000000015,
+      "resolucionMs": 94.7311,
+      "picoRssKiB": 51440,
+      "frente": [
+        {
+          "objetivos": [
+            41302,
+            22930,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D2",
+            "D12",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43634,
+            22630,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D2",
+            "D12",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41880,
+            24099,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42907,
+            23087,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D12",
+            "D13",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42666,
+            23098,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D12",
+            "D2",
+            "D13",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42567,
+            23267,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D12",
+            "D2",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5012,
+      "aceptadas": 642,
+      "aceptadasPeores": 314,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 1
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "geo",
+      "semilla": 202,
+      "tiempoMs": 12.4911,
+      "preparacionMs": 4.952400000000001,
+      "resolucionMs": 7.538699999999999,
+      "picoRssKiB": 48604,
+      "frente": [
+        {
+          "objetivos": [
+            48805,
+            30639,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D4",
+            "D7",
+            "D11",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D5",
+            "R2",
+            "D14",
+            "D6",
+            "R1",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            51083,
+            25143,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D1",
+            "D15",
+            "R1",
+            "D2",
+            "D12",
+            "D10",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49864,
+            26502,
+            3
+          ],
+          "ruta": [
+            "H",
+            "R1",
+            "D15",
+            "D2",
+            "D12",
+            "D10",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D1",
+            "D6",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 112,
+      "replica": 2
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "sa",
+      "semilla": 202,
+      "tiempoMs": 101.4307,
+      "preparacionMs": 5.5184,
+      "resolucionMs": 95.9123,
+      "picoRssKiB": 51244,
+      "frente": [
+        {
+          "objetivos": [
+            43634,
+            22630,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D2",
+            "D12",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41583,
+            23584,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D12",
+            "D2",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42808,
+            23256,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D12",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42567,
+            23267,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D12",
+            "D2",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42332,
+            24278,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D2",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D12",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42431,
+            24109,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D2",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D12",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42240,
+            22996,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D2",
+            "D10",
+            "D12",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5012,
+      "aceptadas": 639,
+      "aceptadasPeores": 287,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 2
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "bb",
+      "semilla": 202,
+      "tiempoMs": 226.17829999999998,
+      "preparacionMs": 5.011099999999999,
+      "resolucionMs": 221.16719999999998,
+      "picoRssKiB": 68636,
+      "frente": [
+        {
+          "objetivos": [
+            43722,
+            22635,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41390,
+            22935,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43610,
+            24362,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43709,
+            24193,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42742,
+            24717,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D15",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42841,
+            24548,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D15",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 20123,
+      "examinados": 300000,
+      "podadosCota": 269399,
+      "podadosEstado": 10478,
+      "hojas": 642,
+      "tamanoInicial": 3,
+      "clavesEstados": 4803,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 2
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "sa",
+      "semilla": 303,
+      "tiempoMs": 102.46079999999999,
+      "preparacionMs": 5.736899999999999,
+      "resolucionMs": 96.7239,
+      "picoRssKiB": 51456,
+      "frente": [
+        {
+          "objetivos": [
+            40716,
+            23015,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D2",
+            "D12",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40617,
+            23184,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D2",
+            "D12",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5012,
+      "aceptadas": 563,
+      "aceptadasPeores": 247,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 3
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "bb",
+      "semilla": 303,
+      "tiempoMs": 226.07659999999998,
+      "preparacionMs": 4.817800000000002,
+      "resolucionMs": 221.2588,
+      "picoRssKiB": 68608,
+      "frente": [
+        {
+          "objetivos": [
+            43722,
+            22635,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41390,
+            22935,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43610,
+            24362,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43709,
+            24193,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42742,
+            24717,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D15",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42841,
+            24548,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D15",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 20123,
+      "examinados": 300000,
+      "podadosCota": 269399,
+      "podadosEstado": 10478,
+      "hojas": 642,
+      "tamanoInicial": 3,
+      "clavesEstados": 4803,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 3
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "geo",
+      "semilla": 303,
+      "tiempoMs": 12.067600000000002,
+      "preparacionMs": 4.8679999999999986,
+      "resolucionMs": 7.199600000000004,
+      "picoRssKiB": 48540,
+      "frente": [
+        {
+          "objetivos": [
+            48805,
+            30639,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D4",
+            "D7",
+            "D11",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D5",
+            "R2",
+            "D14",
+            "D6",
+            "R1",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            51083,
+            25143,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D1",
+            "D15",
+            "R1",
+            "D2",
+            "D12",
+            "D10",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49864,
+            26502,
+            3
+          ],
+          "ruta": [
+            "H",
+            "R1",
+            "D15",
+            "D2",
+            "D12",
+            "D10",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D1",
+            "D6",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 112,
+      "replica": 3
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "bb",
+      "semilla": 404,
+      "tiempoMs": 226.8638,
+      "preparacionMs": 5.200600000000001,
+      "resolucionMs": 221.66320000000002,
+      "picoRssKiB": 68392,
+      "frente": [
+        {
+          "objetivos": [
+            43722,
+            22635,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41390,
+            22935,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43610,
+            24362,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43709,
+            24193,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42742,
+            24717,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D15",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42841,
+            24548,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D15",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 20123,
+      "examinados": 300000,
+      "podadosCota": 269399,
+      "podadosEstado": 10478,
+      "hojas": 642,
+      "tamanoInicial": 3,
+      "clavesEstados": 4803,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 4
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "geo",
+      "semilla": 404,
+      "tiempoMs": 13.420200000000001,
+      "preparacionMs": 5.6052,
+      "resolucionMs": 7.815000000000001,
+      "picoRssKiB": 48448,
+      "frente": [
+        {
+          "objetivos": [
+            48805,
+            30639,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D4",
+            "D7",
+            "D11",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D5",
+            "R2",
+            "D14",
+            "D6",
+            "R1",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            51083,
+            25143,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D1",
+            "D15",
+            "R1",
+            "D2",
+            "D12",
+            "D10",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49864,
+            26502,
+            3
+          ],
+          "ruta": [
+            "H",
+            "R1",
+            "D15",
+            "D2",
+            "D12",
+            "D10",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D1",
+            "D6",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 112,
+      "replica": 4
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "sa",
+      "semilla": 404,
+      "tiempoMs": 101.5963,
+      "preparacionMs": 5.1663,
+      "resolucionMs": 96.43,
+      "picoRssKiB": 51772,
+      "frente": [
+        {
+          "objetivos": [
+            40211,
+            22927,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D12",
+            "D2",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40726,
+            22913,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D12",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42543,
+            22627,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D12",
+            "D2",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40716,
+            23015,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D2",
+            "D12",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42981,
+            22615,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43058,
+            22613,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D12",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40617,
+            23184,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D2",
+            "D12",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5012,
+      "aceptadas": 541,
+      "aceptadasPeores": 235,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 4
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "geo",
+      "semilla": 505,
+      "tiempoMs": 12.268200000000004,
+      "preparacionMs": 5.044900000000002,
+      "resolucionMs": 7.223300000000002,
+      "picoRssKiB": 48748,
+      "frente": [
+        {
+          "objetivos": [
+            48805,
+            30639,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D4",
+            "D7",
+            "D11",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D5",
+            "R2",
+            "D14",
+            "D6",
+            "R1",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            51083,
+            25143,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D1",
+            "D15",
+            "R1",
+            "D2",
+            "D12",
+            "D10",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49864,
+            26502,
+            3
+          ],
+          "ruta": [
+            "H",
+            "R1",
+            "D15",
+            "D2",
+            "D12",
+            "D10",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D1",
+            "D6",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 112,
+      "replica": 5
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "sa",
+      "semilla": 505,
+      "tiempoMs": 104.14420000000001,
+      "preparacionMs": 9.317600000000006,
+      "resolucionMs": 94.8266,
+      "picoRssKiB": 51316,
+      "frente": [
+        {
+          "objetivos": [
+            41826,
+            24055,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D5",
+            "R2",
+            "D3",
+            "D9",
+            "D8",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D2",
+            "D12",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41593,
+            24110,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D2",
+            "D12",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42567,
+            23267,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D12",
+            "D2",
+            "D13",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42666,
+            23098,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D12",
+            "D2",
+            "D13",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42981,
+            22615,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40649,
+            22915,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            40726,
+            22913,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D12",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43058,
+            22613,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D12",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D13",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5012,
+      "aceptadas": 593,
+      "aceptadasPeores": 282,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 5
+    },
+    {
+      "instancia": "city_15",
+      "n": 15,
+      "algoritmo": "bb",
+      "semilla": 505,
+      "tiempoMs": 222.7079,
+      "preparacionMs": 4.751899999999999,
+      "resolucionMs": 217.956,
+      "picoRssKiB": 68772,
+      "frente": [
+        {
+          "objetivos": [
+            43722,
+            22635,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D14",
+            "D6",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            41390,
+            22935,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D7",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43610,
+            24362,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            43709,
+            24193,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D15",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42742,
+            24717,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D15",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            42841,
+            24548,
+            2
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D15",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D3",
+            "D11",
+            "D7",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D1",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 20123,
+      "examinados": 300000,
+      "podadosCota": 269399,
+      "podadosEstado": 10478,
+      "hojas": 642,
+      "tamanoInicial": 3,
+      "clavesEstados": 4803,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 5
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "bb",
+      "semilla": 101,
+      "tiempoMs": 265.88190000000003,
+      "preparacionMs": 6.8675999999999995,
+      "resolucionMs": 259.0143,
+      "picoRssKiB": 67044,
+      "frente": [
+        {
+          "objetivos": [
+            50350,
+            29021,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49643,
+            31101,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "R3",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D17",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49704,
+            31007,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "R1",
+            "D9",
+            "D8",
+            "D3",
+            "D11",
+            "D7",
+            "D16",
+            "D18",
+            "R2",
+            "D5",
+            "D17",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49756,
+            30932,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D20",
+            "D6",
+            "R3",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D17",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 17491,
+      "examinados": 300000,
+      "podadosCota": 263727,
+      "podadosEstado": 18782,
+      "hojas": 40,
+      "tamanoInicial": 1,
+      "clavesEstados": 3432,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 1
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "geo",
+      "semilla": 101,
+      "tiempoMs": 19.557100000000002,
+      "preparacionMs": 6.5122000000000035,
+      "resolucionMs": 13.044899999999998,
+      "picoRssKiB": 49584,
+      "frente": [
+        {
+          "objetivos": [
+            50350,
+            29021,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 147,
+      "replica": 1
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "sa",
+      "semilla": 101,
+      "tiempoMs": 131.6837,
+      "preparacionMs": 6.809099999999997,
+      "resolucionMs": 124.8746,
+      "picoRssKiB": 56020,
+      "frente": [
+        {
+          "objetivos": [
+            46525,
+            28939,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D5",
+            "R2",
+            "D9",
+            "D8",
+            "D3",
+            "D11",
+            "D18",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D15",
+            "R1",
+            "D10",
+            "D2",
+            "D12",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            45426,
+            28940,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D5",
+            "R2",
+            "D9",
+            "D8",
+            "D3",
+            "D11",
+            "D18",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D15",
+            "R1",
+            "D2",
+            "D12",
+            "D10",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5047,
+      "aceptadas": 424,
+      "aceptadasPeores": 188,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 1
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "geo",
+      "semilla": 202,
+      "tiempoMs": 20.374699999999997,
+      "preparacionMs": 7.4345,
+      "resolucionMs": 12.940199999999997,
+      "picoRssKiB": 49660,
+      "frente": [
+        {
+          "objetivos": [
+            50350,
+            29021,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 147,
+      "replica": 2
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "sa",
+      "semilla": 202,
+      "tiempoMs": 143.64620000000002,
+      "preparacionMs": 6.874000000000002,
+      "resolucionMs": 136.7722,
+      "picoRssKiB": 55956,
+      "frente": [
+        {
+          "objetivos": [
+            46746,
+            32010,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D5",
+            "R2",
+            "D18",
+            "D3",
+            "D8",
+            "D9",
+            "D11",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D15",
+            "R1",
+            "D2",
+            "D12",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50450,
+            27994,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D17",
+            "D10",
+            "D12",
+            "D2",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D11",
+            "D18",
+            "R2",
+            "D3",
+            "D8",
+            "D5",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            47383,
+            28034,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            47939,
+            28005,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5047,
+      "aceptadas": 453,
+      "aceptadasPeores": 209,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 2
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "bb",
+      "semilla": 202,
+      "tiempoMs": 259.01570000000004,
+      "preparacionMs": 7.3919999999999995,
+      "resolucionMs": 251.6237,
+      "picoRssKiB": 67088,
+      "frente": [
+        {
+          "objetivos": [
+            50350,
+            29021,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49643,
+            31101,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "R3",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D17",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49704,
+            31007,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "R1",
+            "D9",
+            "D8",
+            "D3",
+            "D11",
+            "D7",
+            "D16",
+            "D18",
+            "R2",
+            "D5",
+            "D17",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49756,
+            30932,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D20",
+            "D6",
+            "R3",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D17",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 17491,
+      "examinados": 300000,
+      "podadosCota": 263727,
+      "podadosEstado": 18782,
+      "hojas": 40,
+      "tamanoInicial": 1,
+      "clavesEstados": 3432,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 2
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "sa",
+      "semilla": 303,
+      "tiempoMs": 144.7768,
+      "preparacionMs": 7.473700000000001,
+      "resolucionMs": 137.3031,
+      "picoRssKiB": 56080,
+      "frente": [
+        {
+          "objetivos": [
+            50350,
+            29021,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49794,
+            29050,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            48875,
+            29363,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D15",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D1",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D11",
+            "D18",
+            "R2",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D17",
+            "D2",
+            "D12",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            47564,
+            30532,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D15",
+            "R1",
+            "D20",
+            "D6",
+            "D1",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D11",
+            "D18",
+            "R2",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D17",
+            "D2",
+            "D12",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49084,
+            29331,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D15",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D1",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D11",
+            "D18",
+            "R2",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            48355,
+            31143,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D2",
+            "D15",
+            "R1",
+            "D20",
+            "D6",
+            "D1",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D9",
+            "D8",
+            "R2",
+            "D5",
+            "D17",
+            "D12",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50729,
+            28930,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D10",
+            "D12",
+            "D2",
+            "D15",
+            "R1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D1",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            48767,
+            30198,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D10",
+            "D12",
+            "D2",
+            "D15",
+            "R1",
+            "D20",
+            "D6",
+            "D1",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5047,
+      "aceptadas": 514,
+      "aceptadasPeores": 243,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 3
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "bb",
+      "semilla": 303,
+      "tiempoMs": 264.79830000000004,
+      "preparacionMs": 6.900599999999997,
+      "resolucionMs": 257.89770000000004,
+      "picoRssKiB": 66912,
+      "frente": [
+        {
+          "objetivos": [
+            50350,
+            29021,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49643,
+            31101,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "R3",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D17",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49704,
+            31007,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "R1",
+            "D9",
+            "D8",
+            "D3",
+            "D11",
+            "D7",
+            "D16",
+            "D18",
+            "R2",
+            "D5",
+            "D17",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49756,
+            30932,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D20",
+            "D6",
+            "R3",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D17",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 17491,
+      "examinados": 300000,
+      "podadosCota": 263727,
+      "podadosEstado": 18782,
+      "hojas": 40,
+      "tamanoInicial": 1,
+      "clavesEstados": 3432,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 3
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "geo",
+      "semilla": 303,
+      "tiempoMs": 19.6228,
+      "preparacionMs": 6.740199999999998,
+      "resolucionMs": 12.882600000000004,
+      "picoRssKiB": 49196,
+      "frente": [
+        {
+          "objetivos": [
+            50350,
+            29021,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 147,
+      "replica": 3
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "bb",
+      "semilla": 404,
+      "tiempoMs": 259.3279,
+      "preparacionMs": 7.637899999999995,
+      "resolucionMs": 251.69,
+      "picoRssKiB": 67004,
+      "frente": [
+        {
+          "objetivos": [
+            50350,
+            29021,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49643,
+            31101,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "R3",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D17",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49704,
+            31007,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "R1",
+            "D9",
+            "D8",
+            "D3",
+            "D11",
+            "D7",
+            "D16",
+            "D18",
+            "R2",
+            "D5",
+            "D17",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49756,
+            30932,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D20",
+            "D6",
+            "R3",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D17",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 17491,
+      "examinados": 300000,
+      "podadosCota": 263727,
+      "podadosEstado": 18782,
+      "hojas": 40,
+      "tamanoInicial": 1,
+      "clavesEstados": 3432,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 4
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "geo",
+      "semilla": 404,
+      "tiempoMs": 18.371299999999998,
+      "preparacionMs": 6.865299999999998,
+      "resolucionMs": 11.506,
+      "picoRssKiB": 49632,
+      "frente": [
+        {
+          "objetivos": [
+            50350,
+            29021,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 147,
+      "replica": 4
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "sa",
+      "semilla": 404,
+      "tiempoMs": 158.8838,
+      "preparacionMs": 7.2403999999999975,
+      "resolucionMs": 151.6434,
+      "picoRssKiB": 56140,
+      "frente": [
+        {
+          "objetivos": [
+            45274,
+            28277,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "R2",
+            "D18",
+            "D11",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D15",
+            "R1",
+            "D10",
+            "D12",
+            "D2",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            45197,
+            28279,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "R2",
+            "D18",
+            "D11",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D15",
+            "R1",
+            "D10",
+            "D2",
+            "D12",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            46802,
+            28891,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "R2",
+            "D18",
+            "D11",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "D14",
+            "D6",
+            "D20",
+            "R1",
+            "D15",
+            "D1",
+            "D10",
+            "D2",
+            "D12",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            46749,
+            31013,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D9",
+            "D8",
+            "D3",
+            "D18",
+            "R2",
+            "D5",
+            "D11",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D15",
+            "R1",
+            "D10",
+            "D2",
+            "D12",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            44759,
+            28291,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "R2",
+            "D18",
+            "D11",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D15",
+            "R1",
+            "D2",
+            "D12",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            46311,
+            31025,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D9",
+            "D8",
+            "D3",
+            "D18",
+            "R2",
+            "D5",
+            "D11",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D15",
+            "R1",
+            "D2",
+            "D12",
+            "D10",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            48808,
+            28706,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D17",
+            "D2",
+            "D12",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "R2",
+            "D5",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49513,
+            28682,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D2",
+            "D12",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "R2",
+            "D5",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49892,
+            27978,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D13",
+            "D2",
+            "D12",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D11",
+            "D18",
+            "R2",
+            "D3",
+            "D8",
+            "D5",
+            "D17",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5047,
+      "aceptadas": 454,
+      "aceptadasPeores": 214,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 4
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "geo",
+      "semilla": 505,
+      "tiempoMs": 22.5328,
+      "preparacionMs": 8.0807,
+      "resolucionMs": 14.452100000000002,
+      "picoRssKiB": 49520,
+      "frente": [
+        {
+          "objetivos": [
+            50350,
+            29021,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 147,
+      "replica": 5
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "sa",
+      "semilla": 505,
+      "tiempoMs": 141.0317,
+      "preparacionMs": 6.9862,
+      "resolucionMs": 134.0455,
+      "picoRssKiB": 56360,
+      "frente": [
+        {
+          "objetivos": [
+            46608,
+            28466,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D12",
+            "D2",
+            "D17",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D5",
+            "R2",
+            "D11",
+            "D18",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D15",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50453,
+            28041,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D9",
+            "D13",
+            "D12",
+            "D10",
+            "D2",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D11",
+            "D18",
+            "R2",
+            "D3",
+            "D8",
+            "D5",
+            "D17",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5047,
+      "aceptadas": 490,
+      "aceptadasPeores": 220,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 5
+    },
+    {
+      "instancia": "city_20",
+      "n": 20,
+      "algoritmo": "bb",
+      "semilla": 505,
+      "tiempoMs": 261.04139999999995,
+      "preparacionMs": 7.923300000000001,
+      "resolucionMs": 253.11809999999997,
+      "picoRssKiB": 66780,
+      "frente": [
+        {
+          "objetivos": [
+            50350,
+            29021,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "R1",
+            "D15",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D5",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49643,
+            31101,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "R3",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D17",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49704,
+            31007,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "R1",
+            "D9",
+            "D8",
+            "D3",
+            "D11",
+            "D7",
+            "D16",
+            "D18",
+            "R2",
+            "D5",
+            "D17",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            49756,
+            30932,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D15",
+            "D1",
+            "D4",
+            "D19",
+            "R3",
+            "D14",
+            "D20",
+            "D6",
+            "R3",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "R2",
+            "D5",
+            "D8",
+            "D9",
+            "D17",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 17491,
+      "examinados": 300000,
+      "podadosCota": 263727,
+      "podadosEstado": 18782,
+      "hojas": 40,
+      "tamanoInicial": 1,
+      "clavesEstados": 3432,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 5
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "bb",
+      "semilla": 101,
+      "tiempoMs": 334.7821,
+      "preparacionMs": 9.173000000000002,
+      "resolucionMs": 325.6091,
+      "picoRssKiB": 75196,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 16151,
+      "examinados": 300000,
+      "podadosCota": 274557,
+      "podadosEstado": 9292,
+      "hojas": 85,
+      "tamanoInicial": 2,
+      "clavesEstados": 5432,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 1
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "geo",
+      "semilla": 101,
+      "tiempoMs": 29.031399999999998,
+      "preparacionMs": 9.6111,
+      "resolucionMs": 19.420299999999997,
+      "picoRssKiB": 55288,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 182,
+      "replica": 1
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "sa",
+      "semilla": 101,
+      "tiempoMs": 168.94449999999998,
+      "preparacionMs": 9.234300000000001,
+      "resolucionMs": 159.7102,
+      "picoRssKiB": 57092,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5082,
+      "aceptadas": 311,
+      "aceptadasPeores": 141,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 1
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "geo",
+      "semilla": 202,
+      "tiempoMs": 28.079600000000003,
+      "preparacionMs": 9.0256,
+      "resolucionMs": 19.054000000000002,
+      "picoRssKiB": 55548,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 182,
+      "replica": 2
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "sa",
+      "semilla": 202,
+      "tiempoMs": 205.01000000000002,
+      "preparacionMs": 9.448599999999999,
+      "resolucionMs": 195.56140000000002,
+      "picoRssKiB": 57384,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            46949,
+            29125,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D25",
+            "D17",
+            "D22",
+            "D5",
+            "D24",
+            "R2",
+            "D8",
+            "D9",
+            "D3",
+            "D11",
+            "D18",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D21",
+            "D15",
+            "R1",
+            "D23",
+            "D10",
+            "D12",
+            "D2",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            46834,
+            29673,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D25",
+            "D17",
+            "D22",
+            "D5",
+            "D24",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D11",
+            "D18",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D21",
+            "D15",
+            "R1",
+            "D23",
+            "D10",
+            "D12",
+            "D2",
+            "D13",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5082,
+      "aceptadas": 439,
+      "aceptadasPeores": 212,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 2
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "bb",
+      "semilla": 202,
+      "tiempoMs": 337.03430000000003,
+      "preparacionMs": 8.979799999999997,
+      "resolucionMs": 328.0545,
+      "picoRssKiB": 75620,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 16151,
+      "examinados": 300000,
+      "podadosCota": 274557,
+      "podadosEstado": 9292,
+      "hojas": 85,
+      "tamanoInicial": 2,
+      "clavesEstados": 5432,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 2
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "sa",
+      "semilla": 303,
+      "tiempoMs": 179.40089999999998,
+      "preparacionMs": 9.434600000000003,
+      "resolucionMs": 169.9663,
+      "picoRssKiB": 56988,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50736,
+            28664,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D11",
+            "D18",
+            "R2",
+            "D24",
+            "D22",
+            "D5",
+            "R2",
+            "D3",
+            "D8",
+            "D9",
+            "D17",
+            "D12",
+            "D2",
+            "D13",
+            "D25",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50657,
+            29176,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D2",
+            "D12",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D9",
+            "D8",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50247,
+            31153,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D12",
+            "D2",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D11",
+            "D18",
+            "R2",
+            "D22",
+            "D5",
+            "D24",
+            "R2",
+            "D3",
+            "D9",
+            "D8",
+            "D17",
+            "D25",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50589,
+            31141,
+            4
+          ],
+          "ruta": [
+            "H",
+            "D2",
+            "D12",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D11",
+            "D18",
+            "R2",
+            "D22",
+            "D5",
+            "D24",
+            "R2",
+            "D3",
+            "D9",
+            "D8",
+            "D17",
+            "D25",
+            "D13",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50630,
+            29729,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5082,
+      "aceptadas": 351,
+      "aceptadasPeores": 168,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 3
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "bb",
+      "semilla": 303,
+      "tiempoMs": 330.9375,
+      "preparacionMs": 8.925500000000003,
+      "resolucionMs": 322.012,
+      "picoRssKiB": 75468,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 16151,
+      "examinados": 300000,
+      "podadosCota": 274557,
+      "podadosEstado": 9292,
+      "hojas": 85,
+      "tamanoInicial": 2,
+      "clavesEstados": 5432,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 3
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "geo",
+      "semilla": 303,
+      "tiempoMs": 28.434900000000003,
+      "preparacionMs": 8.806099999999997,
+      "resolucionMs": 19.628800000000005,
+      "picoRssKiB": 55304,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 182,
+      "replica": 3
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "bb",
+      "semilla": 404,
+      "tiempoMs": 327.5165,
+      "preparacionMs": 10.055600000000002,
+      "resolucionMs": 317.46090000000004,
+      "picoRssKiB": 75188,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 16151,
+      "examinados": 300000,
+      "podadosCota": 274557,
+      "podadosEstado": 9292,
+      "hojas": 85,
+      "tamanoInicial": 2,
+      "clavesEstados": 5432,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 4
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "geo",
+      "semilla": 404,
+      "tiempoMs": 30.2619,
+      "preparacionMs": 9.284600000000001,
+      "resolucionMs": 20.9773,
+      "picoRssKiB": 55104,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 182,
+      "replica": 4
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "sa",
+      "semilla": 404,
+      "tiempoMs": 176.6241,
+      "preparacionMs": 10.209600000000002,
+      "resolucionMs": 166.4145,
+      "picoRssKiB": 57532,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            46317,
+            29111,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D13",
+            "D25",
+            "D17",
+            "D22",
+            "D5",
+            "D24",
+            "R2",
+            "D8",
+            "D9",
+            "D3",
+            "D11",
+            "D18",
+            "D16",
+            "D7",
+            "D19",
+            "D4",
+            "R3",
+            "D14",
+            "D6",
+            "D20",
+            "D1",
+            "D21",
+            "D15",
+            "R1",
+            "D23",
+            "D10",
+            "D2",
+            "D12",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            45937,
+            29669,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D10",
+            "D12",
+            "D2",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5082,
+      "aceptadas": 319,
+      "aceptadasPeores": 152,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 4
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "geo",
+      "semilla": 505,
+      "tiempoMs": 29.277700000000003,
+      "preparacionMs": 9.342100000000002,
+      "resolucionMs": 19.9356,
+      "picoRssKiB": 55300,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 182,
+      "replica": 5
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "sa",
+      "semilla": 505,
+      "tiempoMs": 177.9671,
+      "preparacionMs": 9.6859,
+      "resolucionMs": 168.2812,
+      "picoRssKiB": 57604,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50630,
+            29729,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D9",
+            "D8",
+            "D3",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "heuristica",
+      "evaluadas": 5082,
+      "aceptadas": 432,
+      "aceptadasPeores": 203,
+      "inviables": 0,
+      "iteracionesPorPeso": 700,
+      "replica": 5
+    },
+    {
+      "instancia": "city_25",
+      "n": 25,
+      "algoritmo": "bb",
+      "semilla": 505,
+      "tiempoMs": 333.7027,
+      "preparacionMs": 10.1128,
+      "resolucionMs": 323.5899,
+      "picoRssKiB": 75632,
+      "frente": [
+        {
+          "objetivos": [
+            57022,
+            28064,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D5",
+            "R2",
+            "D24",
+            "D22",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "H"
+          ]
+        },
+        {
+          "objetivos": [
+            50846,
+            29210,
+            3
+          ],
+          "ruta": [
+            "H",
+            "D17",
+            "D25",
+            "D13",
+            "D12",
+            "D2",
+            "D10",
+            "D23",
+            "R1",
+            "D15",
+            "D21",
+            "D1",
+            "D20",
+            "D6",
+            "D14",
+            "R3",
+            "D4",
+            "D19",
+            "D7",
+            "D16",
+            "D18",
+            "D11",
+            "D3",
+            "D8",
+            "D9",
+            "R2",
+            "D24",
+            "D5",
+            "D22",
+            "H"
+          ]
+        }
+      ],
+      "estado": "limite_nodos",
+      "demostrado": false,
+      "expandidos": 16151,
+      "examinados": 300000,
+      "podadosCota": 274557,
+      "podadosEstado": 9292,
+      "hojas": 85,
+      "tamanoInicial": 2,
+      "clavesEstados": 5432,
+      "limiteNodos": 300000,
+      "limiteTiempoMs": 3500,
+      "replica": 5
+    }
+  ]
+}
